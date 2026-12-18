@@ -1,0 +1,8 @@
+{
+  "name": "Remix O/L Map Atlas",
+  "description": "Sri Lankan G.C.E. O/L History (English Medium) interactive map marking trainer with authentic exam Sri Lanka \u0026 World outline maps, syllabus atlas, and past paper exams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
